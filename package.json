@@ -18,7 +18,8 @@
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
     "react-syntax-highlighter": "^15.6.6",
-    "zustand": "^5.0.8"
+    "zustand": "^5.0.8",
+    "thanos-js": "^0.0.11"
   },
   "devDependencies": {
     "@eslint/js": "^9.36.0",
@@ -46,3 +47,4 @@
     "vite": "npm:rolldown-vite@7.1.14"
   }
 }
+
