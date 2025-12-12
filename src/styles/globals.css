@@ -1,0 +1,40 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+@plugin "@tailwindcss/forms";
+
+:root {
+	scroll-behavior: smooth;
+}
+
+html, body, #root {
+	height: 100%;
+}
+
+body {
+	@apply bg-zinc-950 text-zinc-100 antialiased;
+}
+
+.prose pre {
+	@apply !bg-zinc-900 !text-zinc-100 rounded-lg;
+}
+
+.slide {
+	@apply h-screen w-screen overflow-auto;
+}
+
+.slide-inner {
+	@apply max-w-5xl w-full px-8 py-12 mx-auto min-h-screen flex flex-col justify-start;
+}
+
+.heading {
+	@apply text-5xl font-semibold tracking-tight mb-4 text-white;
+}
+
+.subheading {
+	@apply text-xl text-zinc-300 mb-8;
+}
+
+.kbd {
+	@apply inline-flex items-center justify-center rounded border border-zinc-700 bg-zinc-900 px-2 py-0.5 text-xs font-medium text-zinc-200 shadow;
+}
+
